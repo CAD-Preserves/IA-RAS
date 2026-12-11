@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project has been sunsetted in favour of POLARIS as of 11 December 2026, which is the macroregion responsible for housing internal research projects related to Eastern Europe and Russia.
+
 # Abstract
 
 Archaeological data as pulled from the Laboratory of Spatial Archaeology; used for in-progress population estimations by Confoederatio. The original data portal these files were pulled from is available here: https://archaeolog.ru/oanmap/.
