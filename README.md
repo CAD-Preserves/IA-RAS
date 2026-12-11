@@ -1,5 +1,5 @@
 > [!WARNING]
-> This project has been sunsetted in favour of POLARIS as of 11 December 2026, which is the macroregion responsible for housing internal research projects related to Eastern Europe and Russia.
+> This project has been sunsetted in favour of [POLARIS](https://github.com/CAD-Preserves/POLARIS) as of 11 December 2026, which is the macroregion responsible for housing internal research projects related to Eastern Europe and Russia.
 
 # Abstract
 
